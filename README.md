@@ -1,5 +1,7 @@
-# Ultra Send Privacy Policy
+# Ultra Send
 
-Static privacy policy website for the Ultra Send Android app, hosted free on GitHub Pages.
+Website and Privacy Policy for the Ultra Send Android app, hosted free on GitHub Pages.
 
-Files: `index.html`, `style.css`.
+- `index.html` landing page
+- `privacy.html` privacy policy
+- `style.css`, `script.js`
