@@ -101,6 +101,9 @@ details a,.card a{color:var(--or1);text-decoration:underline}
 .cta-box{text-align:center;padding:60px 24px;border-radius:30px;border:1px solid rgba(232,89,26,.4);background:radial-gradient(ellipse at top,rgba(232,89,26,.22),rgba(255,255,255,.02) 70%)}
 .big-lg{width:84px;height:84px;margin-bottom:18px;filter:drop-shadow(0 12px 30px rgba(232,89,26,.5));animation:bob 5s ease-in-out infinite}
 .cta-box p{color:var(--mu);margin:10px 0 26px}
+.note{display:block;margin-top:16px;color:var(--mu);font-size:.85rem}
+.meta{margin-top:14px;font-size:.88rem;color:var(--mu)}
+.meta:empty{display:none}
 
 .foot{border-top:1px solid var(--line);text-align:center;padding:38px 5vw;color:var(--mu);font-size:.92rem}
 .foot .brand{justify-content:center;color:var(--tx);margin-bottom:14px}
